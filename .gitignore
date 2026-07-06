@@ -1,0 +1,11 @@
+# Never commit secrets
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+
+# OS/editor cruft
+.DS_Store
+*.swp
